@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-11-27T19:48:29.174918+00:00",
+  "generated_at": "2026-11-28T18:41:37.931104+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 477,
+    "total_mentions": 478,
     "positivo": 208,
-    "neutro": 149,
+    "neutro": 150,
     "negativo": 120,
     "net_sentiment": 18.4,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 104,
+    "noticia": 105,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 149,
+    "neutro": 150,
     "positivo": 208,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 104,
+      "total": 105,
       "positivo": 27,
-      "neutro": 77,
+      "neutro": 78,
       "negativo": 0
     },
     "facebook": {
@@ -73,12 +73,12 @@
       11
     ],
     [
-      "jrs portal",
+      "Consumidor RS",
       10
     ],
     [
-      "Consumidor RS",
-      9
+      "jrs portal",
+      10
     ],
     [
       "JRS Portal",
@@ -1673,9 +1673,9 @@
     },
     {
       "date": "2026-11-23",
-      "total": 2,
+      "total": 3,
       "positivo": 0,
-      "neutro": 2,
+      "neutro": 3,
       "negativo": 0
     }
   ],
@@ -1695,6 +1695,23 @@
       "sentiment_score": 0.0,
       "is_owned": 0,
       "collected_at": "2026-11-23T22:18:42.302857+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "66cc615d4d20a103ca2859445979877c607769c1",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "Rede de Vantagens GBOEX tem descontos extras na Black Friday - Consumidor RS",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yMWdzQTNJM3puelpGdWlfYTd1TElXWUpQUENqc3pXTk01VXpJekRsZmhoVEZ3UjZnbTAtQTNsd0VsOHZTN1lGMDBoSkZ1Mkxabjh5eU03T0lvTUpZVHRXRkhFcGdNMzY3UVYzYTZ3?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE4yMWdzQTNJM3puelpGdWlfYTd1TElXWUpQUENqc3pXTk01VXpJekRsZmhoVEZ3UjZnbTAtQTNsd0VsOHZTN1lGMDBoSkZ1Mkxabjh5eU03T0lvTUpZVHRXRkhFcGdNMzY3UVYzYTZ3?oc=5\" target=\"_blank\">Rede de Vantagens GBOEX tem descontos extras na Black Friday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Consumidor RS</font>",
+      "author": "Consumidor RS",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-11-28T18:41:16.113913+00:00",
       "raw_id": ""
     },
     {
@@ -10161,23 +10178,6 @@
       "sentiment_score": 0.8,
       "is_owned": 0,
       "collected_at": "2026-07-10T14:40:41.730772+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "522dc756fedbeb4c66320d67024cc950682c12ea",
-      "source": "instagram",
-      "channel": "social",
-      "title": "Tornar-se uma instituição centenária é carregar uma história de solidez, ao mesmo tempo em que os valores da empresa exigem pensamento estratégico, inovação e inquietude para entre…",
-      "url": "https://www.instagram.com/p/DYuAxwYEW2R/",
-      "text": "Tornar-se uma instituição centenária é carregar uma história de solidez, ao mesmo tempo em que os valores da empresa exigem pensamento estratégico, inovação e inquietude para entregar o melhor. Neste dia 24 de maio, o GBOEX, entidade especialista em previdência de risco e produtos combinados com seguro de pessoas, fundada no Rio Grande do Sul, completa 113 anos. Estar entre as empresas mais longevas e sustentáveis, em todos os sentidos da gestão, é motivo de orgulho e responsabilidade para seguirmos preservando o presente e garantindo futuros de tranquilidade.\n\nSe a tradição e a segurança são nossos motes de comunicação e de realidade, a cada ano, é perceptível que para se consolidar é preciso pensar “além das décadas”. Foi nesse período que asseguramos amanhãs de mais proteção para famílias brasileiras, mas também foi nele que, com extremo cuidado, administramos para que novos tempos cheguem com desenvolvimento e serenidade.\n\nEm mais de 100 anos, o mundo enfrentou mudanças econômicas, políticas, episódios bélicos e climáticos, adaptações culturais e sociais. O GBOEX cumpriu o seu papel com resiliência, adaptando-se e apoiando clientes, corretores de seguros, parceiros comerciais, colaboradores e todos os públicos que, de alguma forma, são parte dessa trajetória.\n\nSegundo dados do Instituto Brasileiro de Geografia e Estatística, no País, apenas 0,02% das companhias chegam a um século de existência. Estar entre esse grupo significa resultados, criar caminhos e evoluir, manter a visão com autenticidade. Vimos o futuro chegar muitas vezes e isso nos credencia a seguir.\n\nSe nosso percurso é de orgulho, podemos afirmar que ele é feito de pessoas e para elas. Crescemos sem perder a essência, priorizamos a humanização. Chegamos em 2026 com muitos projetos, com atualizações, com entregas, mas, sobretudo, com a clareza de que pessoas acreditam no que nos propomos a realizar.\n\nPor: Ilton Roberto Brum de Oliveira, Diretor-presidente da Diretoria Executiva do GBOEX\n\n#seguro #segurodevida #seguradora #corretordeseguros #segurosocomcorretordeseguros",
-      "author": "seguronovadigital",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T11:00:01+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.7,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T14:40:41.730842+00:00",
       "raw_id": ""
     }
   ],
