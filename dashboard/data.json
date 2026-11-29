@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-11-28T18:41:37.931104+00:00",
+  "generated_at": "2026-11-29T19:00:24.483531+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 478,
+    "total_mentions": 480,
     "positivo": 208,
-    "neutro": 150,
+    "neutro": 152,
     "negativo": 120,
-    "net_sentiment": 18.4,
+    "net_sentiment": 18.3,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 105,
+    "noticia": 107,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 150,
+    "neutro": 152,
     "positivo": 208,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 105,
+      "total": 107,
       "positivo": 27,
-      "neutro": 78,
+      "neutro": 80,
       "negativo": 0
     },
     "facebook": {
@@ -69,12 +69,12 @@
       44
     ],
     [
-      "Revista Cobertura",
+      "Consumidor RS",
       11
     ],
     [
-      "Consumidor RS",
-      10
+      "Revista Cobertura",
+      11
     ],
     [
       "jrs portal",
@@ -86,7 +86,7 @@
     ],
     [
       "Revista Apólice",
-      5
+      6
     ],
     [
       "Sonho Seguro",
@@ -140,6 +140,13 @@
     },
     {
       "date": "2012-11-28",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
+    },
+    {
+      "date": "2016-02-05",
       "total": 1,
       "positivo": 0,
       "neutro": 1,
@@ -626,6 +633,13 @@
       "total": 1,
       "positivo": 1,
       "neutro": 0,
+      "negativo": 0
+    },
+    {
+      "date": "2024-04-02",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
       "negativo": 0
     },
     {
