@@ -1,24 +1,24 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-04T19:36:33.525042+00:00",
+  "generated_at": "2026-12-05T19:06:34.952932+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 481,
-    "positivo": 209,
+    "total_mentions": 482,
+    "positivo": 210,
     "neutro": 152,
     "negativo": 120,
-    "net_sentiment": 18.5,
+    "net_sentiment": 18.7,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 108,
+    "noticia": 109,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
     "neutro": 152,
-    "positivo": 209,
+    "positivo": 210,
     "negativo": 120
   },
   "by_source_detail": {
@@ -29,8 +29,8 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 108,
-      "positivo": 28,
+      "total": 109,
+      "positivo": 29,
       "neutro": 80,
       "negativo": 0
     },
@@ -81,11 +81,11 @@
       10
     ],
     [
-      "JRS Portal",
-      6
+      "Revista Apólice",
+      7
     ],
     [
-      "Revista Apólice",
+      "JRS Portal",
       6
     ],
     [
@@ -805,8 +805,8 @@
     },
     {
       "date": "2026-01-06",
-      "total": 1,
-      "positivo": 0,
+      "total": 2,
+      "positivo": 1,
       "neutro": 1,
       "negativo": 0
     },
