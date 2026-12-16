@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-16T04:57:52.660714+00:00",
+  "generated_at": "2026-12-16T20:09:42.564752+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 485,
+    "total_mentions": 487,
     "positivo": 210,
-    "neutro": 155,
+    "neutro": 157,
     "negativo": 120,
-    "net_sentiment": 18.6,
+    "net_sentiment": 18.5,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 112,
+    "noticia": 114,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 155,
+    "neutro": 157,
     "positivo": 210,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 112,
+      "total": 114,
       "positivo": 29,
-      "neutro": 83,
+      "neutro": 85,
       "negativo": 0
     },
     "facebook": {
@@ -74,18 +74,18 @@
     ],
     [
       "Consumidor RS",
-      11
+      12
     ],
     [
       "jrs portal",
       10
     ],
     [
-      "JRS Portal",
-      7
+      "Revista Apólice",
+      8
     ],
     [
-      "Revista Apólice",
+      "JRS Portal",
       7
     ],
     [
@@ -766,6 +766,13 @@
       "total": 1,
       "positivo": 1,
       "neutro": 0,
+      "negativo": 0
+    },
+    {
+      "date": "2025-09-08",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
       "negativo": 0
     },
     {
@@ -1694,13 +1701,30 @@
     },
     {
       "date": "2026-12-14",
-      "total": 2,
+      "total": 3,
       "positivo": 0,
-      "neutro": 2,
+      "neutro": 3,
       "negativo": 0
     }
   ],
   "mentions": [
+    {
+      "id": "ea6f16d55cbeb8311c52cd3936f7f469bc5fb361",
+      "source": "gboex_site",
+      "channel": "canal_proprio",
+      "title": "GBOEX tem novo superintendente comercial",
+      "url": "https://www.gboex.com.br/gboex-tem-novo-superintendente-comercial/",
+      "text": "<p>Rogério Marino Bulbotka assume como novo superintendente comercial do GBOEX com foco em novos negócios, previdência e fortalecimento da marca no mercado.</p>\n<p>O post <a href=\"https://www.gboex.com.br/gboex-tem-novo-superintendente-comercial/\">GBOEX tem novo superintendente comercial</a> apareceu primeiro em <a href=\"https://www.gboex.com.br\">GBOEX - Previdência e Seguro de Pessoas </a>.</p>",
+      "author": "GBOEX (oficial)",
+      "domain": "gboex.com.br",
+      "language": "pt",
+      "published_at": "2026-12-16T17:30:03+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 1,
+      "collected_at": "2026-12-16T20:09:35.628860+00:00",
+      "raw_id": ""
+    },
     {
       "id": "d9141787c0ee1d50c843aae642efbf086351e73e",
       "source": "google_news",
@@ -1733,6 +1757,23 @@
       "sentiment_score": 0.0,
       "is_owned": 0,
       "collected_at": "2026-12-15T08:07:52.092577+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "7f7d53763717d83ec1db827da85ff7eafff60eb5",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX tem novo superintendente comercial - Consumidor RS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VOEJKN1lMaExOeFdJZG9kaUpHdVNIdXM3Y25BZWtjQVVwOWtKaU1MMVlkTndpdG9FNGgxM2M0eTNVaVJySG1hMFFvaXJYc0VGTy1URjhqb2haNHVRVFJMNW84eWd3aU4wLWVzTGhPNA?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5VOEJKN1lMaExOeFdJZG9kaUpHdVNIdXM3Y25BZWtjQVVwOWtKaU1MMVlkTndpdG9FNGgxM2M0eTNVaVJySG1hMFFvaXJYc0VGTy1URjhqb2haNHVRVFJMNW84eWd3aU4wLWVzTGhPNA?oc=5\" target=\"_blank\">GBOEX tem novo superintendente comercial</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Consumidor RS</font>",
+      "author": "Consumidor RS",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-16T20:09:20.423342+00:00",
       "raw_id": ""
     },
     {
@@ -10165,40 +10206,6 @@
       "sentiment_score": 0.9,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.322174+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "72ed900069ba7c1739d352a2942218e1bd6b525a",
-      "source": "instagram",
-      "channel": "social",
-      "title": "💙💙",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18321740713285467",
-      "text": "💙💙",
-      "author": "matheusnaibert",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T13:13:49+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.8,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.322296+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "eafa6cdb3e0a862aa50d61897f21d68e55e87a98",
-      "source": "instagram",
-      "channel": "social",
-      "title": "❤️",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18016398203846696",
-      "text": "❤️",
-      "author": "anamaria1rp",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T13:07:31+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.7,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.322391+00:00",
       "raw_id": ""
     }
   ],
