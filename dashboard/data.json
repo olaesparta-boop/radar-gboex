@@ -1,24 +1,24 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-17T17:06:35.362660+00:00",
+  "generated_at": "2026-12-18T16:37:13.616571+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 487,
-    "positivo": 210,
+    "total_mentions": 489,
+    "positivo": 212,
     "neutro": 157,
     "negativo": 120,
-    "net_sentiment": 18.5,
+    "net_sentiment": 18.8,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 114,
+    "noticia": 116,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
     "neutro": 157,
-    "positivo": 210,
+    "positivo": 212,
     "negativo": 120
   },
   "by_source_detail": {
@@ -29,8 +29,8 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 114,
-      "positivo": 29,
+      "total": 116,
+      "positivo": 31,
       "neutro": 85,
       "negativo": 0
     },
@@ -70,7 +70,7 @@
     ],
     [
       "Revista Cobertura",
-      12
+      13
     ],
     [
       "Consumidor RS",
@@ -82,7 +82,7 @@
     ],
     [
       "Revista Apólice",
-      8
+      9
     ],
     [
       "JRS Portal",
@@ -538,6 +538,13 @@
       "negativo": 0
     },
     {
+      "date": "2022-06-27",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
+      "negativo": 0
+    },
+    {
       "date": "2022-07-01",
       "total": 2,
       "positivo": 0,
@@ -598,6 +605,13 @@
       "total": 2,
       "positivo": 0,
       "neutro": 2,
+      "negativo": 0
+    },
+    {
+      "date": "2023-10-02",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
       "negativo": 0
     },
     {
