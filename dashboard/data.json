@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-19T15:41:23.337625+00:00",
+  "generated_at": "2026-12-20T15:57:22.291447+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 489,
+    "total_mentions": 490,
     "positivo": 212,
-    "neutro": 157,
+    "neutro": 158,
     "negativo": 120,
     "net_sentiment": 18.8,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 116,
+    "noticia": 117,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 157,
+    "neutro": 158,
     "positivo": 212,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 116,
+      "total": 117,
       "positivo": 31,
-      "neutro": 85,
+      "neutro": 86,
       "negativo": 0
     },
     "facebook": {
@@ -86,7 +86,7 @@
     ],
     [
       "JRS Portal",
-      7
+      8
     ],
     [
       "Sonho Seguro",
@@ -1470,9 +1470,9 @@
     },
     {
       "date": "2026-08-31",
-      "total": 2,
+      "total": 3,
       "positivo": 1,
-      "neutro": 0,
+      "neutro": 1,
       "negativo": 1
     },
     {
@@ -4883,6 +4883,23 @@
       "is_owned": 0,
       "collected_at": "2026-09-21T16:42:40.672035+00:00",
       "raw_id": "MGYGkWsWPbLAIh3w"
+    },
+    {
+      "id": "ae32648c897ac08b7dca0fbefda2e7315c6e6243",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX lança campanha de comunicação no Mês Farroupilha - JRS Portal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzFvQ1c2MllCZVV6UE9qdTVPcGRwc1AzcldGajViWmZkRk9kMEljTFA5WURPZ1pOaUhQM3FWamdidGZGLXNKQ0s4YVQ4ZW1XelVoYXFrV0Jid1R6WklrSHp1ZnI2RjFhRy1pQUpGSmljbmN1NXpyX1JWNUhwb2dnRjFXVVdMY1REdkpsMEQyclZ5el83WWc?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzFvQ1c2MllCZVV6UE9qdTVPcGRwc1AzcldGajViWmZkRk9kMEljTFA5WURPZ1pOaUhQM3FWamdidGZGLXNKQ0s4YVQ4ZW1XelVoYXFrV0Jid1R6WklrSHp1ZnI2RjFhRy1pQUpGSmljbmN1NXpyX1JWNUhwb2dnRjFXVVdMY1REdkpsMEQyclZ5el83WWc?oc=5\" target=\"_blank\">GBOEX lança campanha de comunicação no Mês Farroupilha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JRS Portal</font>",
+      "author": "JRS Portal",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-08-31T07:00:00+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-20T15:56:59.855371+00:00",
+      "raw_id": ""
     },
     {
       "id": "da49d26cfe04c1a1f1f02b8ed4db25609f7d5f15",
@@ -10203,23 +10220,6 @@
       "sentiment_score": 0.8,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.322076+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "a70644d674b9daee15c29dcd27f936948bb907f0",
-      "source": "instagram",
-      "channel": "social",
-      "title": "Vida longa ao Gboex 💙",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/17857919172644565",
-      "text": "Vida longa ao Gboex 💙",
-      "author": "_oliveiramarcela",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T13:14:50+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.9,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.322174+00:00",
       "raw_id": ""
     }
   ],
