@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-20T15:57:22.291447+00:00",
+  "generated_at": "2026-12-21T20:00:06.546248+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 490,
+    "total_mentions": 491,
     "positivo": 212,
-    "neutro": 158,
+    "neutro": 159,
     "negativo": 120,
-    "net_sentiment": 18.8,
+    "net_sentiment": 18.7,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 117,
+    "noticia": 118,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 158,
+    "neutro": 159,
     "positivo": 212,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 117,
+      "total": 118,
       "positivo": 31,
-      "neutro": 86,
+      "neutro": 87,
       "negativo": 0
     },
     "facebook": {
@@ -81,12 +81,12 @@
       10
     ],
     [
-      "Revista Apólice",
+      "JRS Portal",
       9
     ],
     [
-      "JRS Portal",
-      8
+      "Revista Apólice",
+      9
     ],
     [
       "Sonho Seguro",
@@ -1719,9 +1719,33 @@
       "positivo": 0,
       "neutro": 3,
       "negativo": 0
+    },
+    {
+      "date": "2026-12-21",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
     }
   ],
   "mentions": [
+    {
+      "id": "a865cf066c2ec3fa94ede89ce0331f12c778532c",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX atualiza Planejamento Estratégico - JRS Portal",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORk1LUWM2cmpNdTdNcHRTVEd5bm5ZV0l4NTdqX0xZNS1YNW8tY3VVdEh5N2FKX254T21TSExDOGVKajd3UzN4ZTRUai12R1hKVE5Ua2xYN09RN1BfU1lUbm9NLXlIU0hKMW5BSDZYbmtjR0RNVTNnQzI0dVlXTFRiT2RR?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxORk1LUWM2cmpNdTdNcHRTVEd5bm5ZV0l4NTdqX0xZNS1YNW8tY3VVdEh5N2FKX254T21TSExDOGVKajd3UzN4ZTRUai12R1hKVE5Ua2xYN09RN1BfU1lUbm9NLXlIU0hKMW5BSDZYbmtjR0RNVTNnQzI0dVlXTFRiT2RR?oc=5\" target=\"_blank\">GBOEX atualiza Planejamento Estratégico</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JRS Portal</font>",
+      "author": "JRS Portal",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-21T13:42:32+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-21T19:59:37.095785+00:00",
+      "raw_id": ""
+    },
     {
       "id": "ea6f16d55cbeb8311c52cd3936f7f469bc5fb361",
       "source": "gboex_site",
@@ -10203,23 +10227,6 @@
       "sentiment_score": 0.75,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.321938+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "ee2e8d184f66f05b61870d4e91ffefb8e9716018",
-      "source": "instagram",
-      "channel": "social",
-      "title": "🥳🎉💙",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18468677983099811",
-      "text": "🥳🎉💙",
-      "author": "paullaab",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T13:31:24+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.8,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.322076+00:00",
       "raw_id": ""
     }
   ],
