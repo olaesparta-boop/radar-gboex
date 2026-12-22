@@ -1,24 +1,24 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-21T20:00:06.546248+00:00",
+  "generated_at": "2026-12-22T17:51:15.441481+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 491,
-    "positivo": 212,
-    "neutro": 159,
+    "total_mentions": 493,
+    "positivo": 213,
+    "neutro": 160,
     "negativo": 120,
-    "net_sentiment": 18.7,
+    "net_sentiment": 18.9,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 118,
+    "noticia": 120,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 159,
-    "positivo": 212,
+    "neutro": 160,
+    "positivo": 213,
     "negativo": 120
   },
   "by_source_detail": {
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 118,
-      "positivo": 31,
-      "neutro": 87,
+      "total": 120,
+      "positivo": 32,
+      "neutro": 88,
       "negativo": 0
     },
     "facebook": {
@@ -69,20 +69,20 @@
       45
     ],
     [
+      "Consumidor RS",
+      13
+    ],
+    [
       "Revista Cobertura",
       13
     ],
     [
-      "Consumidor RS",
-      12
+      "JRS Portal",
+      10
     ],
     [
       "jrs portal",
       10
-    ],
-    [
-      "JRS Portal",
-      9
     ],
     [
       "Revista Apólice",
@@ -1658,6 +1658,13 @@
       "negativo": 0
     },
     {
+      "date": "2026-10-27",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
+      "negativo": 0
+    },
+    {
       "date": "2026-10-28",
       "total": 1,
       "positivo": 0,
@@ -1726,9 +1733,50 @@
       "positivo": 0,
       "neutro": 1,
       "negativo": 0
+    },
+    {
+      "date": "2026-12-22",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
     }
   ],
   "mentions": [
+    {
+      "id": "8e62e80187de7f19567db754edae2f59587a87c1",
+      "source": "gboex_site",
+      "channel": "canal_proprio",
+      "title": "GBOEX atualiza Planejamento Estratégico",
+      "url": "https://www.gboex.com.br/gboex-atualiza-planejamento-estrategico/",
+      "text": "<p>Projetos compreendem o próximo triênio e têm base em análises do mercado e dos fatores que influenciam os negócios. Com revisão anual e projetos de três anos, o GBOEX mantém o Planejamento Estratégico alinhado aos valores da empresa centenária, especialista em previdência e seguro de pessoas. Além disso, no segundo semestre, a instituição elaborou o...  <a class=\"excerpt-read-more\" href=\"https://www.gboex.com.br/gboex-atualiza-planejamento-estrategico/\" title=\"Read GBOEX atualiza Planejamento Estratégico \">Leia mais &#187;</a></p>\n<p>O post <a href=\"https://www.gboex.com.br/gboex-atualiza-planejamento-estrategico/\">GBOEX atualiza Planejamento Estratégico </a> apareceu primeiro em <a href=\"https://www.gboex.com.br\">GBOEX - Previdência e Seguro de Pessoas </a>.</p>",
+      "author": "GBOEX (oficial)",
+      "domain": "gboex.com.br",
+      "language": "pt",
+      "published_at": "2026-12-22T12:31:26+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 1,
+      "collected_at": "2026-12-22T17:51:08.648511+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "be0f5eeb29c92f55c3ee4d88ceed3b26571e4d99",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX atualiza Planejamento Estratégico - Consumidor RS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wZG1XTDVySjQ2OWdzM1RFSDdDNk9MZjZFWFhqVl9nMkR6YjFNRXY4azRpZUJQUzRCLWY0ZFRPMV9xUU5KUUpaREpWMy0waE9RYnlnMHpWVG4zN0dlM0FDVGdsUFdEREYwNERjbW5DQQ?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5wZG1XTDVySjQ2OWdzM1RFSDdDNk9MZjZFWFhqVl9nMkR6YjFNRXY4azRpZUJQUzRCLWY0ZFRPMV9xUU5KUUpaREpWMy0waE9RYnlnMHpWVG4zN0dlM0FDVGdsUFdEREYwNERjbW5DQQ?oc=5\" target=\"_blank\">GBOEX atualiza Planejamento Estratégico</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Consumidor RS</font>",
+      "author": "Consumidor RS",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-22T03:45:06+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-22T17:50:44.320419+00:00",
+      "raw_id": ""
+    },
     {
       "id": "a865cf066c2ec3fa94ede89ce0331f12c778532c",
       "source": "google_news",
@@ -2050,6 +2098,23 @@
       "sentiment_score": 0.6,
       "is_owned": 1,
       "collected_at": "2026-11-03T18:14:28.688116+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "6e1f34644a1bf315deac3250efbc2d7edaef7682",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX investe na área de Relacionamento com o Cliente - JRS Portal",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEM0Vk5mTlc0SHVkbzl2MmJZWXBEVTVSU2daSjVmVXp6NnBFQ3ltOUtyODRSV18xakNsQU9WdmxmSElZV0NXaVdxOFlSdk9XeFlzV2ZFN29reGRQUFRuVFVNWXQ3ZjhYODQ0NFpTb0FXZ28wcm5QU055Wmd1dkNJcXdXdFlDeVd6bFFsZ2Fwa2ZoaDlm?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEM0Vk5mTlc0SHVkbzl2MmJZWXBEVTVSU2daSjVmVXp6NnBFQ3ltOUtyODRSV18xakNsQU9WdmxmSElZV0NXaVdxOFlSdk9XeFlzV2ZFN29reGRQUFRuVFVNWXQ3ZjhYODQ0NFpTb0FXZ28wcm5QU055Wmd1dkNJcXdXdFlDeVd6bFFsZ2Fwa2ZoaDlm?oc=5\" target=\"_blank\">GBOEX investe na área de Relacionamento com o Cliente</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JRS Portal</font>",
+      "author": "JRS Portal",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "sentiment": "positivo",
+      "sentiment_score": 0.6,
+      "is_owned": 0,
+      "collected_at": "2026-12-22T17:50:44.322075+00:00",
       "raw_id": ""
     },
     {
@@ -10176,57 +10241,6 @@
       "sentiment_score": 0.7,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.321692+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "efd65aec1b82fc69c5485ad399cc4eb35ac48bba",
-      "source": "instagram",
-      "channel": "social",
-      "title": "❤️❤️❤️",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/17927351268337543",
-      "text": "❤️❤️❤️",
-      "author": "jucaantonietto",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T14:22:42+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.75,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321781+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "2ae5576a749000ecaabc1e22eccabc99fc54ec9e",
-      "source": "instagram",
-      "channel": "social",
-      "title": "Orgulho de fazer parte desta Empresa. 👏👏👏",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18063771218442214",
-      "text": "Orgulho de fazer parte desta Empresa. 👏👏👏",
-      "author": "luizguazina.adv",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T14:21:41+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.85,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321869+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "0d7e712240a3b3cb9db2964f1867da610074f398",
-      "source": "instagram",
-      "channel": "social",
-      "title": "❤️❤️❤️",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/17978039198975133",
-      "text": "❤️❤️❤️",
-      "author": "robertabetagomes",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T14:21:40+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.75,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321938+00:00",
       "raw_id": ""
     }
   ],
