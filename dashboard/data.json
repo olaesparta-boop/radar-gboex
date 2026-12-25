@@ -1,24 +1,24 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-24T17:33:06.170465+00:00",
+  "generated_at": "2026-12-25T17:29:44.961522+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 493,
-    "positivo": 213,
+    "total_mentions": 494,
+    "positivo": 214,
     "neutro": 160,
     "negativo": 120,
-    "net_sentiment": 18.9,
+    "net_sentiment": 19.0,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 120,
+    "noticia": 121,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
     "neutro": 160,
-    "positivo": 213,
+    "positivo": 214,
     "negativo": 120
   },
   "by_source_detail": {
@@ -29,8 +29,8 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 120,
-      "positivo": 32,
+      "total": 121,
+      "positivo": 33,
       "neutro": 88,
       "negativo": 0
     },
@@ -66,7 +66,7 @@
     ],
     [
       "SEGS Portal Nacional",
-      45
+      46
     ],
     [
       "Consumidor RS",
@@ -805,6 +805,13 @@
     },
     {
       "date": "2025-10-21",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
+      "negativo": 0
+    },
+    {
+      "date": "2025-10-24",
       "total": 1,
       "positivo": 1,
       "neutro": 0,
