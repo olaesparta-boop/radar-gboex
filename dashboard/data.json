@@ -1,23 +1,23 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-27T17:16:19.373394+00:00",
+  "generated_at": "2026-12-28T21:16:15.234654+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 496,
+    "total_mentions": 498,
     "positivo": 214,
-    "neutro": 162,
+    "neutro": 164,
     "negativo": 120,
-    "net_sentiment": 19.0,
+    "net_sentiment": 18.9,
     "sources": 185,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 123,
+    "noticia": 125,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 162,
+    "neutro": 164,
     "positivo": 214,
     "negativo": 120
   },
@@ -29,9 +29,9 @@
       "negativo": 0
     },
     "google_news": {
-      "total": 123,
+      "total": 125,
       "positivo": 33,
-      "neutro": 90,
+      "neutro": 92,
       "negativo": 0
     },
     "facebook": {
@@ -70,11 +70,15 @@
     ],
     [
       "Consumidor RS",
-      13
+      14
     ],
     [
       "Revista Cobertura",
       13
+    ],
+    [
+      "Revista Apólice",
+      10
     ],
     [
       "JRS Portal",
@@ -83,10 +87,6 @@
     [
       "jrs portal",
       10
-    ],
-    [
-      "Revista Apólice",
-      9
     ],
     [
       "Sonho Seguro",
@@ -1673,9 +1673,9 @@
     },
     {
       "date": "2026-10-22",
-      "total": 1,
+      "total": 2,
       "positivo": 0,
-      "neutro": 1,
+      "neutro": 2,
       "negativo": 0
     },
     {
@@ -1761,9 +1761,33 @@
       "positivo": 0,
       "neutro": 1,
       "negativo": 0
+    },
+    {
+      "date": "2026-12-28",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
     }
   ],
   "mentions": [
+    {
+      "id": "2369fc9e43b32c7ecfc3493f881f52c89188d6fe",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros - Revista Apólice",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGxKOTluUG5VTkZKTUYtSHoxT3pwT1NodUIzcnFZQ0Zxc3FvV0tzT2MwVzVuMkRWdjN2TTlobjRMcndWdFN5cHVxYzhKUXlnNGpsQXFPb2NOc2Y2R2hLeWxkbEFnVjZuaThBSU5oamlRR2NiVy1VMHROa0t4dXFCbHA4Tm03b2NnbGJUQ3pqX0p5TjF6ZXVnbk5sbHFRczhMYVNZdkRVOGkwOThCUVhXSTB3?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGxKOTluUG5VTkZKTUYtSHoxT3pwT1NodUIzcnFZQ0Zxc3FvV0tzT2MwVzVuMkRWdjN2TTlobjRMcndWdFN5cHVxYzhKUXlnNGpsQXFPb2NOc2Y2R2hLeWxkbEFnVjZuaThBSU5oamlRR2NiVy1VMHROa0t4dXFCbHA4Tm03b2NnbGJUQ3pqX0p5TjF6ZXVnbk5sbHFRczhMYVNZdkRVOGkwOThCUVhXSTB3?oc=5\" target=\"_blank\">GBOEX encerra o ano com lançamento de campanha para corretores de seguros</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Apólice</font>",
+      "author": "Revista Apólice",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-28T15:59:31+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-28T21:15:43.354727+00:00",
+      "raw_id": ""
+    },
     {
       "id": "8e62e80187de7f19567db754edae2f59587a87c1",
       "source": "gboex_site",
@@ -2153,6 +2177,23 @@
       "sentiment_score": 0.0,
       "is_owned": 0,
       "collected_at": "2026-10-23T15:38:36.561480+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "49af4602a195f0d1842d79ff08c41d22a4774f46",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX promove capacitação para corretores de seguros - Consumidor RS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45WkFOaHVNVHczMlJnM1REaVhhWEUzZGt1Uk1oTmxRQTkyNzZ2T3FjY0JHM05vM0kwMGpMem4tSjh2bG9HdzdmVlM2ckk2RldmRzlQWW1DZFAwM0hnNUs2Ty00V0FtX0Y4d0V0WUFfRQ?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE45WkFOaHVNVHczMlJnM1REaVhhWEUzZGt1Uk1oTmxRQTkyNzZ2T3FjY0JHM05vM0kwMGpMem4tSjh2bG9HdzdmVlM2ckk2RldmRzlQWW1DZFAwM0hnNUs2Ty00V0FtX0Y4d0V0WUFfRQ?oc=5\" target=\"_blank\">GBOEX promove capacitação para corretores de seguros</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Consumidor RS</font>",
+      "author": "Consumidor RS",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-10-22T07:00:00+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-28T21:15:43.356080+00:00",
       "raw_id": ""
     },
     {
@@ -10228,40 +10269,6 @@
       "sentiment_score": 0.75,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.321553+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "72933eee05a1334653a0d6c685621a3271d96164",
-      "source": "instagram",
-      "channel": "social",
-      "title": "Evoluir sem perder a essência! Parabéns pelos 113 anos de solidez, GBOEX! Orgulho de ter  aprendido tanto com essa empresa formada por um time incrível!",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/17929492944273655",
-      "text": "Evoluir sem perder a essência! Parabéns pelos 113 anos de solidez, GBOEX! Orgulho de ter  aprendido tanto com essa empresa formada por um time incrível!",
-      "author": "claudiafmr",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T16:47:52+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.9,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321622+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "e5739c182fff72245af0787fb9edbcd8209e9a53",
-      "source": "instagram",
-      "channel": "social",
-      "title": "❤️",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18024752720827347",
-      "text": "❤️",
-      "author": "crislemosnunes",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T14:37:34+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.7,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321692+00:00",
       "raw_id": ""
     }
   ],
