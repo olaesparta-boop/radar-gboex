@@ -1,37 +1,37 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-28T21:16:15.234654+00:00",
+  "generated_at": "2026-12-29T18:31:07.770519+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 498,
-    "positivo": 214,
-    "neutro": 164,
+    "total_mentions": 500,
+    "positivo": 215,
+    "neutro": 165,
     "negativo": 120,
-    "net_sentiment": 18.9,
-    "sources": 185,
+    "net_sentiment": 19.0,
+    "sources": 186,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 125,
+    "noticia": 127,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "neutro": 164,
-    "positivo": 214,
+    "positivo": 215,
+    "neutro": 165,
     "negativo": 120
   },
   "by_source_detail": {
+    "google_news": {
+      "total": 127,
+      "positivo": 34,
+      "neutro": 93,
+      "negativo": 0
+    },
     "instagram": {
       "total": 127,
       "positivo": 81,
       "neutro": 46,
-      "negativo": 0
-    },
-    "google_news": {
-      "total": 125,
-      "positivo": 33,
-      "neutro": 92,
       "negativo": 0
     },
     "facebook": {
@@ -69,12 +69,12 @@
       48
     ],
     [
-      "Consumidor RS",
+      "Revista Cobertura",
       14
     ],
     [
-      "Revista Cobertura",
-      13
+      "Consumidor RS",
+      14
     ],
     [
       "Revista Apólice",
@@ -1764,13 +1764,54 @@
     },
     {
       "date": "2026-12-28",
-      "total": 1,
+      "total": 2,
       "positivo": 0,
-      "neutro": 1,
+      "neutro": 2,
+      "negativo": 0
+    },
+    {
+      "date": "2026-12-29",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
       "negativo": 0
     }
   ],
   "mentions": [
+    {
+      "id": "e6bed20a8c94b4d01d89d856af4261e65abdb86f",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "Desafio 2027: GBOEX premia corretor com viagem - Live Marketing News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS1hUME9jSXJpQ2JoQ3RTbU1zM1U1Z09rS0w0RTZWSmlvRmZmTzFMUmFhaTgyemVJZTlrR19raTloT0EyNTd0UzhTVDJEdHQtOXROTE8xV0hPSFlHUkJYYjBFSHQ5bkhXSWhDTWVLcXY4eEM5LXFMUW8tSkxGZ0ZjMXpRaUdGUHFDQmd3emI0b3E?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQS1hUME9jSXJpQ2JoQ3RTbU1zM1U1Z09rS0w0RTZWSmlvRmZmTzFMUmFhaTgyemVJZTlrR19raTloT0EyNTd0UzhTVDJEdHQtOXROTE8xV0hPSFlHUkJYYjBFSHQ5bkhXSWhDTWVLcXY4eEM5LXFMUW8tSkxGZ0ZjMXpRaUdGUHFDQmd3emI0b3E?oc=5\" target=\"_blank\">Desafio 2027: GBOEX premia corretor com viagem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Live Marketing News</font>",
+      "author": "Live Marketing News",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-29T14:40:00+00:00",
+      "sentiment": "positivo",
+      "sentiment_score": 0.6,
+      "is_owned": 0,
+      "collected_at": "2026-12-29T18:30:33.446933+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "26205268db51d2e2b9b7703115d7c51b233c87f5",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros - Revista Cobertura",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHJKNnlSWURnQXNVRjBVU1c2UVlRQWpiNmNoTTdBRGw3OC04R01ONjdmbE1iS0pUcWhqamxZekhxME91Wmt2V1owcS1zUk9qWHlCMnZNbktMUngzRk1VSkpJdmJxejktejBNb0VsX1hEUzdIWjRKTUY2dkpzM0RMRFY4SkVnLVd0clBZZjV0czJrZ1hMRC1iSFpPZmpaaThCOVN0Wl9hTGlIWjBKcEZFdWlieThyYW1lNWdvZjItYW96Ry0yYTM5aDA2eTZqWFFHYVEzbUZBZm8?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHJKNnlSWURnQXNVRjBVU1c2UVlRQWpiNmNoTTdBRGw3OC04R01ONjdmbE1iS0pUcWhqamxZekhxME91Wmt2V1owcS1zUk9qWHlCMnZNbktMUngzRk1VSkpJdmJxejktejBNb0VsX1hEUzdIWjRKTUY2dkpzM0RMRFY4SkVnLVd0clBZZjV0czJrZ1hMRC1iSFpPZmpaaThCOVN0Wl9hTGlIWjBKcEZFdWlieThyYW1lNWdvZjItYW96Ry0yYTM5aDA2eTZqWFFHYVEzbUZBZm8?oc=5\" target=\"_blank\">GBOEX encerra o ano com lançamento de campanha para corretores de seguros</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Cobertura</font>",
+      "author": "Revista Cobertura",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-28T22:09:53+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-29T18:30:33.446644+00:00",
+      "raw_id": ""
+    },
     {
       "id": "2369fc9e43b32c7ecfc3493f881f52c89188d6fe",
       "source": "google_news",
@@ -10235,40 +10276,6 @@
       "sentiment_score": 0.75,
       "is_owned": 0,
       "collected_at": "2026-07-10T00:09:02.321412+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "07b2c9693f2a8ad703cd2ce22a929a942c84bb3c",
-      "source": "instagram",
-      "channel": "social",
-      "title": "👏👏👏👏",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18000783839956326",
-      "text": "👏👏👏👏",
-      "author": "zestecca",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T17:55:44+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.75,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321483+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "de605dd9ea87e97b1bc8510c89a85376c1bcb65b",
-      "source": "instagram",
-      "channel": "social",
-      "title": "👏🏻 👏🏻👏🏻👏🏻👏🏻",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18101593157014202",
-      "text": "👏🏻 👏🏻👏🏻👏🏻👏🏻",
-      "author": "ampliarecomunicacao",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T17:24:46+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.75,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321553+00:00",
       "raw_id": ""
     }
   ],
