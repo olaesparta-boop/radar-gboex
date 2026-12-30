@@ -1,31 +1,31 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-29T18:31:07.770519+00:00",
+  "generated_at": "2026-12-30T20:14:20.446839+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 500,
+    "total_mentions": 502,
     "positivo": 215,
-    "neutro": 165,
+    "neutro": 167,
     "negativo": 120,
-    "net_sentiment": 19.0,
+    "net_sentiment": 18.9,
     "sources": 186,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 127,
+    "noticia": 129,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
     "positivo": 215,
-    "neutro": 165,
+    "neutro": 167,
     "negativo": 120
   },
   "by_source_detail": {
     "google_news": {
-      "total": 127,
+      "total": 129,
       "positivo": 34,
-      "neutro": 93,
+      "neutro": 95,
       "negativo": 0
     },
     "instagram": {
@@ -66,7 +66,7 @@
     ],
     [
       "SEGS Portal Nacional",
-      48
+      50
     ],
     [
       "Revista Cobertura",
@@ -595,6 +595,13 @@
     },
     {
       "date": "2022-09-29",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
+    },
+    {
+      "date": "2023-03-07",
       "total": 1,
       "positivo": 0,
       "neutro": 1,
@@ -1749,6 +1756,13 @@
       "negativo": 0
     },
     {
+      "date": "2026-12-15",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
+    },
+    {
       "date": "2026-12-21",
       "total": 1,
       "positivo": 0,
@@ -1895,6 +1909,23 @@
       "sentiment_score": 0.0,
       "is_owned": 1,
       "collected_at": "2026-12-16T20:09:35.628860+00:00",
+      "raw_id": ""
+    },
+    {
+      "id": "3b1fddd53a885808475298088ec8f678dadf7db5",
+      "source": "google_news",
+      "channel": "noticia",
+      "title": "GBOEX tem novo superintendente comercial | SEGS Portal Nacional de Seguros, Saúde, Info, Ti, Educação - SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWERKWlZzTWVkT1BOMU9neTdUYkJHb3lWRmVPNGRNQXR5Szl5bVFyb1pSWFpzX25aOVF2YjVIMFdub3hUSDYwWkI1alFxeVpCU0ExbDVsdldDMEJLM3RMaXRVMUs5Z3h6R2xMYzFUNU15M1hVUi1oR2p1Rl9fc2lRREdET0tEYWRTRGFJ0gGLAUFVX3lxTFBYREpaVnNNZWRPUE4xT2d5N1RiQkdveVZGZU80ZE1BdHlLOXltUXJvWlJYWnNfblo5UXZiNUgwV25veFRINjBaQjVqUXF5WkJTQTFsNWx2V0MwQkszdExpdFUxSzlneHpHbExjMVQ1TXkzWFVSLWhHanVGX19zaVFER0RPS0RhZFNEYUk?oc=5",
+      "text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWERKWlZzTWVkT1BOMU9neTdUYkJHb3lWRmVPNGRNQXR5Szl5bVFyb1pSWFpzX25aOVF2YjVIMFdub3hUSDYwWkI1alFxeVpCU0ExbDVsdldDMEJLM3RMaXRVMUs5Z3h6R2xMYzFUNU15M1hVUi1oR2p1Rl9fc2lRREdET0tEYWRTRGFJ0gGLAUFVX3lxTFBYREpaVnNNZWRPUE4xT2d5N1RiQkdveVZGZU80ZE1BdHlLOXltUXJvWlJYWnNfblo5UXZiNUgwV25veFRINjBaQjVqUXF5WkJTQTFsNWx2V0MwQkszdExpdFUxSzlneHpHbExjMVQ1TXkzWFVSLWhHanVGX19zaVFER0RPS0RhZFNEYUk?oc=5\" target=\"_blank\">GBOEX tem novo superintendente comercial | SEGS Portal Nacional de Seguros, Saúde, Info, Ti, Educação</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SEGS Portal Nacional</font>",
+      "author": "SEGS Portal Nacional",
+      "domain": "news.google.com",
+      "language": "pt",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "sentiment": "neutro",
+      "sentiment_score": 0.0,
+      "is_owned": 0,
+      "collected_at": "2026-12-30T20:13:58.029914+00:00",
       "raw_id": ""
     },
     {
@@ -10259,23 +10290,6 @@
       "sentiment_score": 0.0,
       "is_owned": 1,
       "collected_at": "2026-07-09T23:51:01.880450+00:00",
-      "raw_id": ""
-    },
-    {
-      "id": "b0ce9446ccf2fe730ed8bc2f0192b1f2b608ab85",
-      "source": "instagram",
-      "channel": "social",
-      "title": "👏💙🎂",
-      "url": "https://www.instagram.com/p/DYuOQBwyI4E/c/18014401520699877",
-      "text": "👏💙🎂",
-      "author": "samuel_calebe_",
-      "domain": "instagram.com",
-      "language": "pt",
-      "published_at": "2026-05-24T18:16:17+00:00",
-      "sentiment": "positivo",
-      "sentiment_score": 0.75,
-      "is_owned": 0,
-      "collected_at": "2026-07-10T00:09:02.321412+00:00",
       "raw_id": ""
     }
   ],
