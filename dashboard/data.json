@@ -1,31 +1,31 @@
 {
   "brand": "GBOEX",
-  "generated_at": "2026-12-30T20:14:20.446839+00:00",
+  "generated_at": "2026-12-31T18:25:00.655854+00:00",
   "lookback_days": 30,
   "kpis": {
-    "total_mentions": 502,
-    "positivo": 215,
-    "neutro": 167,
+    "total_mentions": 504,
+    "positivo": 216,
+    "neutro": 168,
     "negativo": 120,
-    "net_sentiment": 18.9,
+    "net_sentiment": 19.0,
     "sources": 186,
     "ra_score": "Reputação no Reclame Aqui: 7.4/10 · Bom · 25 reclamações/30d"
   },
   "by_channel": {
-    "noticia": 129,
+    "noticia": 131,
     "social": 286,
     "reclamacao": 87
   },
   "by_sentiment": {
-    "positivo": 215,
-    "neutro": 167,
+    "positivo": 216,
+    "neutro": 168,
     "negativo": 120
   },
   "by_source_detail": {
     "google_news": {
-      "total": 129,
-      "positivo": 34,
-      "neutro": 95,
+      "total": 131,
+      "positivo": 35,
+      "neutro": 96,
       "negativo": 0
     },
     "instagram": {
@@ -66,7 +66,7 @@
     ],
     [
       "SEGS Portal Nacional",
-      50
+      52
     ],
     [
       "Revista Cobertura",
@@ -290,6 +290,13 @@
       "total": 1,
       "positivo": 0,
       "neutro": 1,
+      "negativo": 0
+    },
+    {
+      "date": "2018-07-24",
+      "total": 1,
+      "positivo": 1,
+      "neutro": 0,
       "negativo": 0
     },
     {
@@ -672,6 +679,13 @@
     },
     {
       "date": "2024-04-02",
+      "total": 1,
+      "positivo": 0,
+      "neutro": 1,
+      "negativo": 0
+    },
+    {
+      "date": "2024-08-21",
       "total": 1,
       "positivo": 0,
       "neutro": 1,
